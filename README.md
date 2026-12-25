@@ -9,7 +9,7 @@
     </a>
   </p>
   <p>
-    <img src="https://img.shields.io/badge/version-1.1.0-8B5CF6?style=flat" alt="Version 1.1.0" />
+    <img src="https://img.shields.io/badge/version-1.2.0-8B5CF6?style=flat" alt="Version 1.2.0" />
     <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat&logo=react" alt="React 19" />
     <img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=flat&logo=typescript" alt="TypeScript" />
     <img src="https://img.shields.io/badge/Vite-6-646CFF?style=flat&logo=vite&logoColor=white" alt="Vite 6" />
@@ -41,6 +41,10 @@
 | ✈️ | **Travel planner** | Compare several cities side by side; your list is saved for next time |
 | 💡 | **Smart insights** | Daily summary, activity scores (running, cycling, beach…) and what to wear |
 | 🔭 | **Astronomy** | Sun path, dawn/dusk and golden hours, moon phase and rise/set, visible planets |
+| 🕒 | **Best time outside** | Scores the next 24 hours and picks the nicest time to go out |
+| 📍 | **Weather anywhere** | Tap any point on the map for the conditions there |
+| 🔗 | **Share links** | Send a link that opens the exact place you're looking at |
+| 📱 | **Installable & offline** | Add it to your phone; it opens without internet with the last saved weather |
 | 🌗 | **Light & dark themes** | Polished glass design in both themes, responsive from phone to desktop |
 
 ---
