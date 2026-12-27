@@ -9,7 +9,7 @@
     </a>
   </p>
   <p>
-    <img src="https://img.shields.io/badge/version-1.2.0-8B5CF6?style=flat" alt="Version 1.2.0" />
+    <img src="https://img.shields.io/badge/version-1.2.1-8B5CF6?style=flat" alt="Version 1.2.1" />
     <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat&logo=react" alt="React 19" />
     <img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=flat&logo=typescript" alt="TypeScript" />
     <img src="https://img.shields.io/badge/Vite-6-646CFF?style=flat&logo=vite&logoColor=white" alt="Vite 6" />
