@@ -9,7 +9,7 @@
     </a>
   </p>
   <p>
-    <img src="https://img.shields.io/badge/version-1.2.1-8B5CF6?style=flat" alt="Version 1.2.1" />
+    <img src="https://img.shields.io/badge/version-1.3.2-8B5CF6?style=flat" alt="Version 1.3.2" />
     <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat&logo=react" alt="React 19" />
     <img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=flat&logo=typescript" alt="TypeScript" />
     <img src="https://img.shields.io/badge/Vite-6-646CFF?style=flat&logo=vite&logoColor=white" alt="Vite 6" />
@@ -45,6 +45,7 @@
 | 📍 | **Weather anywhere** | Tap any point on the map for the conditions there |
 | 🔗 | **Share links** | Send a link that opens the exact place you're looking at |
 | 📱 | **Installable & offline** | Add it to your phone; it opens without internet with the last saved weather |
+| 🤖 | **AI weather assistant** | Ask in your own words and get an answer from the live forecast, powered by an open model |
 | 🌗 | **Light & dark themes** | Polished glass design in both themes, responsive from phone to desktop |
 
 ---
@@ -74,6 +75,7 @@
 ## 🛠️ Built with
 
 React 19 · TypeScript · Vite 6 · Tailwind CSS 4 · Zustand · Framer Motion · Recharts · Leaflet · Three.js / react-globe.gl  
+AI assistant: Gemma, an open model on Cloudflare Workers AI  
 Weather data from [OpenWeatherMap](https://openweathermap.org/) · Base maps by Esri
 
 ---
