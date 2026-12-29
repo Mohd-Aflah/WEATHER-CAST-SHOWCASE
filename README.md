@@ -22,7 +22,23 @@
   </p>
 </div>
 
-<p align="center"><img src="screenshots/home.jpg" alt="Home page with the interactive 3D globe" width="900" /></p>
+<p align="center"><a href="https://weathercast.aflah.xyz"><img src="demo.gif" alt="Weather-Cast demo: 3D globe, dashboard, analytics, maps, travel, AI assistant and astronomy" width="800" /></a></p>
+
+---
+
+## 🌐 The website
+
+**[weathercast.aflah.xyz](https://weathercast.aflah.xyz)** is free to use, with no account or sign-up. It works on phones, tablets and computers.
+
+| Page | What you'll find |
+|---|---|
+| [Home](https://weathercast.aflah.xyz/) | Interactive 3D globe and city search |
+| [Dashboard](https://weathercast.aflah.xyz/dashboard) | Current weather, alerts, 48-hour and 6-day forecast, air quality |
+| [Analytics](https://weathercast.aflah.xyz/analytics) | Charts for the next 5 days |
+| [Maps](https://weathercast.aflah.xyz/maps) | Rain, wind, temperature, cloud and pressure layers |
+| [Travel](https://weathercast.aflah.xyz/travel) | Compare cities side by side |
+| [Insights](https://weathercast.aflah.xyz/insights) | AI assistant, best time outside, activity scores, what to wear |
+| [Astronomy](https://weathercast.aflah.xyz/astronomy) | Sun, moon and visible planets |
 
 ---
 
@@ -54,6 +70,10 @@
 
 <table>
   <tr>
+    <td><img src="screenshots/home.jpg" alt="Home page with the 3D globe" /><p align="center"><b>3D globe</b></p></td>
+    <td><img src="screenshots/ai-assistant.jpg" alt="AI weather assistant" /><p align="center"><b>AI weather assistant</b></p></td>
+  </tr>
+  <tr>
     <td><img src="screenshots/dashboard.jpg" alt="Dashboard" /><p align="center"><b>Dashboard</b></p></td>
     <td><img src="screenshots/dashboard-details.jpg" alt="Forecast, air quality and sun" /><p align="center"><b>Forecast, air quality & sun</b></p></td>
   </tr>
@@ -76,7 +96,7 @@
 
 React 19 · TypeScript · Vite 6 · Tailwind CSS 4 · Zustand · Framer Motion · Recharts · Leaflet · Three.js / react-globe.gl  
 AI assistant: Gemma, an open model on Cloudflare Workers AI  
-Weather data from [OpenWeatherMap](https://openweathermap.org/) · Base maps by Esri
+Weather data from [OpenWeatherMap](https://openweathermap.org/) · Base maps by Esri · Hosted on Cloudflare Pages
 
 ---
 
