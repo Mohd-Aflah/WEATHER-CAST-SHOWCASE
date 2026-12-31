@@ -20,6 +20,7 @@
     Built by <a href="https://aflah.xyz"><strong>Mohd-Aflah</strong></a> &nbsp;·&nbsp;
     <a href="mailto:support@aflah.xyz">support@aflah.xyz</a>
   </p>
+  <p>This repository is a showcase. The source code is private.</p>
 </div>
 
 <p align="center"><a href="https://weathercast.aflah.xyz"><img src="demo.gif" alt="Weather-Cast demo: 3D globe, dashboard, analytics, maps, travel, AI assistant and astronomy" width="800" /></a></p>
